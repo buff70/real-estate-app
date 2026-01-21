@@ -1,0 +1,15 @@
+<h2>Available Properties</h2>
+<div *ngFor="let p of properties"></div>
+
+<div *ngFor="let p of properties" style="border:1px solid #ccc; padding:10px; margin-bottom:10px;">
+  <h3>{{ p.title }}</h3>
+  <p><b>Type:</b> {{ p.type }}</p>
+  <p><b>Location:</b> {{ p.location }}</p>
+  <p><b>Price:</b> ₹{{ p.price }}</p>
+  <p><b>Bedrooms:</b> {{ p.bedrooms }}</p>
+  <p><b>Area:</b> {{ p.area }} sq.ft</p>
+  <p><b>Agent:</b> {{ p.agent }}</p>
+
+  <a [routerLink]="['/property', p.id]">View Details</a>
+</div>
+
